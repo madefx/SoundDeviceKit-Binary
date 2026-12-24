@@ -1,5 +1,5 @@
 // swift-tools-version: 5.9
-// SoundDeviceKit 0.3.0 — binary distribution. © 2026 MadeFX; see LICENSE and LICENSE-COMMERCIAL.md.
+// SoundDeviceKit 0.4.0 — binary distribution. © 2026 MadeFX; see LICENSE and LICENSE-COMMERCIAL.md.
 import PackageDescription
 
 let package = Package(
@@ -9,8 +9,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "SoundDeviceKit",
-            url: "https://github.com/madefx/SoundDeviceKit-Binary/releases/download/0.3.0/SoundDeviceKit-0.3.0.xcframework.zip",
-            checksum: "20f6ecfaa527eeaa7ce445ae2ffcc4857b48392a782330e99aff02ae955cfb27"
+            url: "https://github.com/madefx/SoundDeviceKit-Binary/releases/download/0.4.0/SoundDeviceKit-0.4.0.xcframework.zip",
+            checksum: "abdf667175f2a85c608eceb115010c824e4e579c408d380ac187d558a25a56c5"
         ),
     ]
 )
